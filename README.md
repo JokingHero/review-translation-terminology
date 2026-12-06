@@ -26,26 +26,24 @@ mkdir -p "$skill_dir/translation-terminology" && cp SKILL.md "$skill_dir/transla
 
 The copied file should be at `translation-terminology/SKILL.md` inside the chosen directory. Start a new session in the project and invoke the skill.
 
-## Install in ChatGPT on the web
+## Use in ChatGPT on the web
 
-Create a folder named `translation-terminology`, copy `SKILL.md` into it, and compress that folder into a ZIP with your file manager. Alternatively, run this command from the repository root with Python 3. It creates `translation-terminology.zip` containing `translation-terminology/SKILL.md`.
+### Try it in one chat
 
-```bash
-python3 - <<'PY'
-from zipfile import ZipFile
+1. Open [SKILL.md](SKILL.md) on GitHub and click **Copy raw file** next to **Raw**.
+2. In a new ChatGPT chat, type `Follow the instructions below for my request.` Then paste the file contents and add your request or the example below in the same message.
 
-with ZipFile("translation-terminology.zip", "w") as archive:
-    archive.write("SKILL.md", "translation-terminology/SKILL.md")
-PY
-```
+### Install it as a skill
 
-If your workspace allows skill uploads, open **Plugins → Skills → Add → Upload from your computer** and select the ZIP. [ChatGPT Skills help](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) · [OpenAI upload example](https://community.openai.com/t/codex-created-a-skill-can-i-get-chatgpt-to-use-it/1408796/8)
+If your workspace allows skill uploads, you can add the skill for use in new chats. [ChatGPT Skills help](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
 
-Once the skill appears under **Installed**, type `@` in a chat and select `translation-terminology`. [ChatGPT skill invocation](https://learn.chatgpt.com/docs/build-skills)
+1. Open [SKILL.md](SKILL.md) on GitHub and click **Download raw file** next to **Raw**.
+2. In ChatGPT, open **Plugins → Skills → Add → Upload from your computer** and select `SKILL.md`. Review the details and click **Create**. [Single-file upload walkthrough](https://www.promptu.dev/learn/skills/chatgpt)
+3. Once the skill appears under **Installed**, type `@` in a chat and select `translation-terminology`. [ChatGPT skill invocation](https://learn.chatgpt.com/docs/build-skills)
 
-### Use a ChatGPT Project if skill uploads are unavailable
+### Reuse it in a ChatGPT Project
 
-Create a project and add `SKILL.md` as a project source. Under **Project settings → Instructions**, add `Follow SKILL.md when defining translation terms, reviewing manuscripts, or drafting rebuttals.` Run the example below in a chat inside that project. [ChatGPT Projects help](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
+If skill uploads are unavailable, create a ChatGPT Project. Download `SKILL.md` using **Download raw file** on GitHub and add it as a project source. Under **Project settings → Instructions**, add `Follow SKILL.md when defining translation terms, reviewing manuscripts, or drafting rebuttals.` Run the example below in a chat inside that project. [ChatGPT Projects help](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
 
 ## Example prompt
 
